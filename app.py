@@ -47,7 +47,7 @@ st.write(
 )
 
 # Backend API URL
-API_URL = "http://127.0.0.1:8000/predict"
+API_URL = "https://astrotalk-predict.onrender.com"
 
 # User details
 name = st.text_input("👤 Enter Your Name")
